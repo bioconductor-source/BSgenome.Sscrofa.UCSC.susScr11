@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Sscrofa.UCSC.susScr11_1.4.2.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Sscrofa.UCSC.susScr11",
+  "source_ver": "src/contrib/BSgenome.Sscrofa.UCSC.susScr11_1.4.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Sscrofa.UCSC.susScr11_1.4.2.tar.gz",
+  "version": "1.4.2"
+}
